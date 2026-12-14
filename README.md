@@ -9,6 +9,10 @@ Currently working on [ReFind.ch](https://refind.ch), an AI-assisted marketplace 
 - **iOS:** Swift, UIKit, AVFoundation, XCTest / Swift Testing
 - **Android:** Kotlin, Java, CameraX, JUnit / Robolectric
 
+### Projects
+
+**[InsetKit](https://github.com/thenorthsolo/InsetKit)**: edge-to-edge window insets for Android View apps. One line per view applies the status bar, navigation bar, cutout and keyboard insets as padding or margins, follows the keyboard animation frame by frame, and includes a debug overlay. Kotlin, with a Java-friendly API.
+
 ### Open-source contributions
 
 Bug fixes with regression tests in the Flutter ecosystem and popular native libraries:
